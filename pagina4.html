@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <!-- Link para o Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body >
+     <!-- barra navegaçao -->
+  
+        <nav class="navbar navbar-dark bg-dark">
+          <div class="container1">
+            <a class="navbar-brand" href="#"></a>
+            <ul class="nav">
+              <li class="nav-item"><a class="nav-link active" href="pagina1.html">Início</a></li>
+              <li class="nav-item"><a class="nav-link" href="pagina2.html">Produtos</a></li>
+               <li class="nav-item"><a class="nav-link" href="pagina3.html">Acessórios</a></li>
+              <li class="nav-item"><a class="nav-link" href="pagina5.html">Sobre</a></li>
+             
+            </ul>
+          </div>
+        </nav>
+</body>
+
+    
+
+
+
+  <div class="container bg-white p-5 rounded shadow-lg">
+
+    
+    <form>
+      <h1 class="text-center mb-4">Contato!</h1>
+
+      <!-- Nome -->
+      <div class="mb-3">
+        <label for="Nome Completo" class="form-label">Nome Completo:</label>
+        <input type="text" class="form-control" id="Nome Completo" name="Nome Completo" required>
+      </div>
+
+      <!-- Email  -->
+      <div class="mb-3">
+        <label for="email" class="form-label">Email:</label>
+        <input type="email" class="form-control" id="email" name="email" required>
+      </div>
+
+      <!-- Assunto -->
+      <div class="mb-3">
+        <label class="form-label">Assunto:</label>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" id="Troca" name="Assunto" value="Troca">
+          <label class="form-check-label" for="lp1">Troca Produto</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" id="Informações" name="Assunto" value="Informações">
+          <label class="form-check-label" for="Informações">Informações</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" id="Reclamações" name="Assunto" value="Reclamações">
+          <label class="form-check-label" for="Reclamações">Reclamações</label>
+        </div>
+      </div>
+
+      
+      <!-- Assunto -->
+      <div class="mb-3">
+        <label for="Assunto" class="form-label">Motivo de Contato:</label>
+        <textarea class="form-control" id="Assunto" name="Assunto" rows="4" required></textarea>
+      </div>
+
+      <!-- Encaminhamento -->
+      <div class="mb-3">
+        <label class="form-label">Encaminhamento:</label>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="Proprietária" name="encaminhamento" value="Proprietária">
+          <label class="form-check-label" for="direcao">Proprietária Samyra</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="Proprietária" name="encaminhamento" value="Proprietária">
+          <label class="form-check-label" for="socio">Proprietária Anna Lara</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="Atendentes" name="encaminhamento" value="Atendentes">
+          <label class="form-check-label" for="nutricionista">Atendentes</label>
+        </div>
+      </div>
+
+      <!-- Botão Enviar -->
+      <div class="d-grid">
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </div>
+    </form>
+  </div>
+
+ 
+
+  <!-- Scripts Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
